@@ -27,9 +27,9 @@ eJPT, ISC2 CC, IHK Informationssicherheitsbeauftragter, LPI Linux Essentials, Sc
 ### Tools and stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=linux,windows,powershell,bash,docker,kubernetes,nginx,cloudflare,raspberrypi&theme=dark" alt="Linux, Windows, PowerShell, Bash, Docker, Kubernetes, nginx, Cloudflare, Raspberry Pi" />
+  <img src="https://skillicons.dev/icons?i=linux,kali,windows,powershell,bash,docker,kubernetes,nginx,cloudflare,raspberrypi&theme=dark" alt="Linux, Kali Linux, Windows, PowerShell, Bash, Docker, Kubernetes, nginx, Cloudflare, Raspberry Pi" />
   <br />
-  <img src="https://skillicons.dev/icons?i=flutter,dart,python,postgres,supabase,hugo,git,github&theme=dark" alt="Flutter, Dart, Python, PostgreSQL, Supabase, Hugo, Git, GitHub" />
+  <img src="https://skillicons.dev/icons?i=flutter,dart,python,postgres,supabase,git,github,githubactions&theme=dark" alt="Flutter, Dart, Python, PostgreSQL, Supabase, Git, GitHub, GitHub Actions" />
 </p>
 
-Security: Burp Suite, Kali Linux, Nmap, Active Directory hardening
+Also: Burp Suite, Nmap, Active Directory, Hugo
