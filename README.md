@@ -2,6 +2,12 @@
 <h3 align="center">System Administrator · Software Development Student · Future Cybersecurity Engineer</h3>
 
 <p align="center">
+  <a href="https://weeklypatch.dev">
+    <img src="https://img.shields.io/badge/Blog-weeklypatch.dev-14b8a6?style=for-the-badge&logoColor=white" alt="Blog" />
+  </a>
+  <a href="https://peakworld.app">
+    <img src="https://img.shields.io/badge/App-PeakWorld-14b8a6?style=for-the-badge&logoColor=white" alt="PeakWorld" />
+  </a>
   <a href="https://linkedin.com/in/nikolas-korten">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
@@ -15,7 +21,8 @@
 - Studying for a **B.Sc. in Software Development**
 - Working towards a career in **Cybersecurity**, with a focus on security engineering and infrastructure hardening
 - Currently exploring **agile project management**, **Kubernetes** and **container security**
-- Building **PeakWorld**, a mobile app for mountaineers and summit collectors
+- Writing about bug bounty, Hack The Box and PortSwigger labs on my blog **[weeklypatch.dev](https://weeklypatch.dev)**
+- Building **[PeakWorld](https://peakworld.app)**, a mobile app for mountaineers and summit collectors
 
 ---
 
