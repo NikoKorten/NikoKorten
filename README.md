@@ -6,10 +6,13 @@ IT system administrator, software development student and security enthusiast.
 
 ### About
 
-- IT system administrator in the public sector (Active Directory, Linux, endpoints)
-- Studying for a B.Sc. in Software Development
-- Bug bounty, Hack The Box and PortSwigger Web Security Academy, with writeups on [weeklypatch.dev](https://weeklypatch.dev)
-- Building [PeakWorld](https://peakworld.app), a mobile app for mountaineers and summit collectors
+```diff
++ IT system administrator in the public sector (Active Directory, Linux, endpoints)
++ Studying for a B.Sc. in Software Development
++ Bug bounty, Hack The Box and PortSwigger Web Security Academy
++ Writing it all down at weeklypatch.dev
++ Building PeakWorld, a mobile app for mountaineers and summit collectors
+```
 
 ### Certifications
 
@@ -23,4 +26,10 @@ eJPT, ISC2 CC, IHK Informationssicherheitsbeauftragter, LPI Linux Essentials, Sc
 
 ### Tools and stack
 
-Linux, Windows Server, Active Directory, Docker, Kubernetes, Burp Suite, Kali Linux, Flutter, PostgreSQL, Supabase, Hugo, Git
+<p>
+  <img src="https://skillicons.dev/icons?i=linux,windows,powershell,bash,docker,kubernetes,nginx,cloudflare,raspberrypi&theme=dark" alt="Linux, Windows, PowerShell, Bash, Docker, Kubernetes, nginx, Cloudflare, Raspberry Pi" />
+  <br />
+  <img src="https://skillicons.dev/icons?i=flutter,dart,python,postgres,supabase,hugo,git,github&theme=dark" alt="Flutter, Dart, Python, PostgreSQL, Supabase, Hugo, Git, GitHub" />
+</p>
+
+Security: Burp Suite, Kali Linux, Nmap, Active Directory hardening
